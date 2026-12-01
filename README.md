@@ -1,13 +1,12 @@
-<h1 align="center">Hi 👋, I'm Podamala Nireesha</h1>
+<h1 align="center">Hi, I'm Podamala Nireesha</h1>
 <h3 align="center">Aspiring Software Engineer | Full-Stack Developer | Cloud & DevOps Enthusiast</h3>
 
-- 🌱 I’m currently learning **Full-Stack Web Development, Cloud Computing, DevOps, Data Structures and Algorithms**
+I’m currently learning **Full-Stack Web Development, Cloud Computing, DevOps, Data Structures and Algorithms**
 
-- 💬 Ask me about **Python, C, JavaScript, HTML, CSS, SQL, Full-Stack Development, Cloud Computing, AWS, DevOps, Git, GitHub and CI/CD**
+Ask me about **Python, C, JavaScript, HTML, CSS, SQL, Full-Stack Development, Cloud Computing, AWS, DevOps, Git, GitHub and CI/CD**
 
-- 📫 How to reach me **reddynireesha06@gmail.com**
-
-- ⚡ Fun fact **I love turning ideas into real-world projects and learning new technologies!**
+How to reach me **reddynireesha06@gmail.com**
+ Fun fact **I love turning ideas into real-world projects and learning new technologies!**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
